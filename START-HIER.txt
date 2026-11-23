@@ -1,0 +1,27 @@
+DAS UNSICHTBARE RÄTSEL
+3D-Unterrichtsfilm mit leiser Musik · Chemie · Jahrgang 9
+
+1. Unterricht-starten.html doppelklicken.
+2. F drücken: Vollbild.
+3. Unterricht starten anklicken oder Leertaste drücken.
+4. Maus zur Seite bewegen. Die Bedienleiste verschwindet automatisch.
+5. Jede Szene hält an. Mit Nächste Szene oder der Leertaste fortfahren.
+6. Nach Szene 6 bleibt das Schlussbild stehen. Neu starten beginnt von vorn.
+
+Am Stück in der Bedienleiste spielt alle 100 Filmsekunden ohne Pausen.
+
+Keine Installation, kein Internet. Leise, abschaltbare Originalmusik.
+Die HTML-Datei kann allein auf einen USB-Stick kopiert werden.
+Bei langsamer Darstellung in der Bedienleiste die Qualität Low wählen.
+
+Leertaste: Pause / Fortsetzen / nächste Szene
+R: Neustart
+F: Vollbild
+Pfeiltasten: 5 Sekunden zurück / vor
+1 bis 6: Szenenauswahl
+H: Bedienleiste aus-/einblenden
+M: Musik stummschalten / einschalten
+
+Hinweise, Unterrichtsimpulse und Modellgrenzen: README.md oder ⓘ im Film.
+
+Universalindikator: Säure rötlich, Base blauviolett, Mischung grün.

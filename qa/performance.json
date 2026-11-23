@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-22T07:01:20.876Z",
+  "samples": [
+    {
+      "quality": "high",
+      "start": 34,
+      "viewport": "1920×1080",
+      "fps": 36.79761312779711,
+      "scale": 0.8
+    },
+    {
+      "quality": "high",
+      "start": 60,
+      "viewport": "1920×1080",
+      "fps": 30.024813895781637,
+      "scale": 0.8
+    },
+    {
+      "quality": "high",
+      "start": 72,
+      "viewport": "1920×1080",
+      "fps": 55.237621298830554,
+      "scale": 1
+    },
+    {
+      "quality": "low",
+      "start": 34,
+      "viewport": "1920×1080",
+      "fps": 60.09436304941644,
+      "scale": 1
+    },
+    {
+      "quality": "low",
+      "start": 60,
+      "viewport": "1920×1080",
+      "fps": 52.94556301267711,
+      "scale": 1
+    },
+    {
+      "quality": "low",
+      "start": 72,
+      "viewport": "1920×1080",
+      "fps": 60.12974051896207,
+      "scale": 1
+    }
+  ]
+}

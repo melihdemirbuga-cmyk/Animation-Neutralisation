@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-22T11:46:20.205Z",
+  "checks": [
+    {
+      "name": "Musik wird lokal vorbereitet, aber startet nicht vor Bedienhandlung",
+      "ok": true
+    },
+    {
+      "name": "Musik besitzt Signal ohne digitales Clipping",
+      "ok": true
+    },
+    {
+      "name": "Musik startet nach echtem Klick",
+      "ok": true
+    },
+    {
+      "name": "Stummschaltung",
+      "ok": true
+    },
+    {
+      "name": "Lautstärkeregler",
+      "ok": true
+    },
+    {
+      "name": "Musik bleibt bei einem Zeitsprung synchron",
+      "ok": true
+    },
+    {
+      "name": "Musik folgt der Wiedergaberate",
+      "ok": true
+    },
+    {
+      "name": "Pause hält die Musik an",
+      "ok": true
+    },
+    {
+      "name": "Musik verklingt vor dem eingefrorenen Schlussbild",
+      "ok": true
+    },
+    {
+      "name": "Am Filmende kein weiterlaufender Audioknoten",
+      "ok": true
+    },
+    {
+      "name": "Offline-Musik ohne Netzwerkanfragen",
+      "ok": true
+    },
+    {
+      "name": "Keine Audio- oder Browserfehler",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "network": [],
+  "audio": {
+    "ready": true,
+    "unlocked": true,
+    "playing": false,
+    "muted": false,
+    "volume": 0.18,
+    "peak": 0.72,
+    "rms": 0.1817597188958527,
+    "offset": null,
+    "rate": 1.5,
+    "error": ""
+  }
+}

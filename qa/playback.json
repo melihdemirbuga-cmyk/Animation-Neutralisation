@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-22T11:50:00.265Z",
+  "viewport": "1280×720",
+  "quality": "Low",
+  "gpu": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "samples": [
+    {
+      "wallSeconds": 26.023,
+      "filmTime": 26.196799999999904,
+      "renderedFrames": 1533,
+      "scale": 1
+    },
+    {
+      "wallSeconds": 52.052,
+      "filmTime": 52.226600000000715,
+      "renderedFrames": 3075,
+      "scale": 1
+    },
+    {
+      "wallSeconds": 78.066,
+      "filmTime": 78.24000000000325,
+      "renderedFrames": 4590,
+      "scale": 1
+    },
+    {
+      "wallSeconds": 104.093,
+      "filmTime": 100,
+      "renderedFrames": 5896,
+      "scale": 1
+    }
+  ],
+  "errors": [],
+  "completed": true,
+  "frozen": true,
+  "audioStopped": true,
+  "audioReady": true
+}

@@ -1,0 +1,39 @@
+DAS UNSICHTBARE RÄTSEL - PRÜFPROTOKOLL - VERSION 1.2
+Prüfdatum: 22.11.2026 (Europe/Berlin)
+
+TypeScript-Prüfung und Vite-Produktionsbuild: erfolgreich.
+Zeitsteuerung: 8 von 8 Tests bestanden.
+Browser: 20 von 20 Prüfungen bestanden.
+Musik: 12 von 12 Prüfungen bestanden.
+Interaktion und Farbkonfiguration: 31 von 31 Prüfungen bestanden.
+Insgesamt 71 automatisierte Prüfungen bestanden.
+
+Universalindikator: Säure rötlich, Natronlauge blauviolett, Mischung grün.
+Farben und Beschriftungen im Browser visuell kontrolliert.
+Unterrichtsmodus standardmäßig aktiv: alle sechs Szenen stoppen.
+Letzte Ansicht der abgeschlossenen Szene bleibt vor dem Weiterklick erhalten.
+Genau eine Aktion pro Szenenende: Nächste Szene, abschließend Neu starten.
+Weiterklick und Leertaste starten jeweils nur die nächste Szene.
+Musik stoppt in Denkpausen; keine selbsttätige Weiterwiedergabe.
+Keine weiteren Entscheidungsoptionen oder zusätzlichen Szenen vorweggenommen.
+
+Optionaler Modus Am Stück vollständig über 100 Sekunden mit Musik geprüft.
+Schlussbild dauerhaft eingefroren; Musik am Ende gestoppt.
+Rund 59 Bilder pro Filmsekunde im Mittel bei 1280 x 720, Low.
+Grafik: ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)
+Diese Messung gilt für das geprüfte System.
+
+Prüfungen in 1920 x 1080 sowie 1280 x 720.
+Keine Browser-, Shader- oder Audiofehler.
+Keine externen HTTP(S)-Anfragen der Anwendung oder Musik.
+Identisches Bild nach Rücksprung, atomare Ionen-Zusammensetzung, Ladungsbilanz,
+Volumenerhaltung, Vollbild, Zeitleiste und Wiedergaberaten geprüft.
+Die eigentliche Neutralisationsreaktion im Teilchenmodell bleibt ungelöst.
+
+Prüfdaten: qa/report.json, qa/audio-report.json, qa/interaction-report.json,
+qa/playback.json. Szenenaufnahmen: qa/revision und qa/interaktion-*.png.
+Modellgrenzen und Fachquelle: README.md. Sichtprüfung: QUALITAETSPRUEFUNG.md.
+Der Vergleichsbericht qa/performance.json stammt aus Version 1.1.
+
+SHA-256 der ausgelieferten Offline-Datei:
+DA669C5C292644534C9107EA6B7A593727BF7485B0AB5BEDDDA44DF5BF966159

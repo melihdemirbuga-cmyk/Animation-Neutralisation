@@ -1,0 +1,131 @@
+{
+  "date": "2026-11-22T11:46:03.950Z",
+  "checks": [
+    {
+      "name": "Szenenstopps sind standardmäßig eingeschaltet",
+      "ok": true
+    },
+    {
+      "name": "Szene 1: Ende, Musik und Bild halten korrekt an",
+      "ok": true
+    },
+    {
+      "name": "Szene 1: genau eine konkrete Aktion",
+      "ok": true
+    },
+    {
+      "name": "Szene 1: kein automatisches Weiterlaufen",
+      "ok": true
+    },
+    {
+      "name": "Szene 1: eine Bedienhandlung startet nur die nächste Szene",
+      "ok": true
+    },
+    {
+      "name": "Szene 2: Ende, Musik und Bild halten korrekt an",
+      "ok": true
+    },
+    {
+      "name": "Szene 2: genau eine konkrete Aktion",
+      "ok": true
+    },
+    {
+      "name": "Szene 2: kein automatisches Weiterlaufen",
+      "ok": true
+    },
+    {
+      "name": "Szene 2: eine Bedienhandlung startet nur die nächste Szene",
+      "ok": true
+    },
+    {
+      "name": "Szene 3: Ende, Musik und Bild halten korrekt an",
+      "ok": true
+    },
+    {
+      "name": "Szene 3: genau eine konkrete Aktion",
+      "ok": true
+    },
+    {
+      "name": "Szene 3: kein automatisches Weiterlaufen",
+      "ok": true
+    },
+    {
+      "name": "Szene 3: eine Bedienhandlung startet nur die nächste Szene",
+      "ok": true
+    },
+    {
+      "name": "Szene 4: Ende, Musik und Bild halten korrekt an",
+      "ok": true
+    },
+    {
+      "name": "Szene 4: genau eine konkrete Aktion",
+      "ok": true
+    },
+    {
+      "name": "Szene 4: kein automatisches Weiterlaufen",
+      "ok": true
+    },
+    {
+      "name": "Szene 4: eine Bedienhandlung startet nur die nächste Szene",
+      "ok": true
+    },
+    {
+      "name": "Szene 5: Ende, Musik und Bild halten korrekt an",
+      "ok": true
+    },
+    {
+      "name": "Szene 5: genau eine konkrete Aktion",
+      "ok": true
+    },
+    {
+      "name": "Szene 5: kein automatisches Weiterlaufen",
+      "ok": true
+    },
+    {
+      "name": "Szene 5: eine Bedienhandlung startet nur die nächste Szene",
+      "ok": true
+    },
+    {
+      "name": "Szene 6: Ende, Musik und Bild halten korrekt an",
+      "ok": true
+    },
+    {
+      "name": "Szene 6: genau eine konkrete Aktion",
+      "ok": true
+    },
+    {
+      "name": "Szene 6: kein automatisches Weiterlaufen",
+      "ok": true
+    },
+    {
+      "name": "Letzte Aktion startet wieder bei Szene 1",
+      "ok": true
+    },
+    {
+      "name": "Am Stück überspringt die automatische Szenenpause",
+      "ok": true
+    },
+    {
+      "name": "Universalindikator ist fachlich bezeichnet",
+      "ok": true
+    },
+    {
+      "name": "Natronlauge blauviolett, Mischung grün konfiguriert",
+      "ok": true
+    },
+    {
+      "name": "Weiter-Button in 720p sichtbar",
+      "ok": true
+    },
+    {
+      "name": "Keine externen Netzwerkanfragen",
+      "ok": true
+    },
+    {
+      "name": "Keine Browser- oder Shaderfehler",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "network": []
+}
