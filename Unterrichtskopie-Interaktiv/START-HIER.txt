@@ -1,0 +1,26 @@
+DAS UNSICHTBARE RÄTSEL – INTERAKTIVE UNTERRICHTSKOPIE
+
+Unterricht-starten.html doppelklicken, dann Unterricht starten.
+
+1. Zwei unbenannte Lösungen, je ein Tropfen Universalindikator, Farbentwicklung.
+2. Stopp: Auf beiden Gefäßen steht Name und darunter ?.
+3. Namen einblenden zeigt Salzsäure und Natronlauge. Der Film bleibt stehen.
+   Unter beiden Gefäßen sind jetzt ihre Teilchenmodellbuttons verfügbar.
+   Zurück zu den Lösungen führt wieder zum Mischungsbutton.
+4. Lösungen mischen startet den Mischvorgang und stoppt bei der grünen Mischung.
+5. Nach dem fertigen Mischen kommt der Teilchenmodellbutton der Mischung hinzu.
+   Teilchenmodell unter einem Gefäß zoomt nur in die ausgewählte Lösung.
+6. Die Mischung zeigt zunächst ?. Erst Teilchenmodell zeigen deckt sie auf.
+7. Zurück zu den Lösungen führt wieder zur Übersicht.
+
+R: Neustart, beide Aufdeckungen wieder verdecken.
+F: Vollbild. M: Musik. H: Bedienleiste. Esc: zurück aus einer Teilchenansicht.
+Die Teilchen bewegen und drehen sich automatisch. Leertaste: Pause / Fortsetzen.
+H₂O: Very Low ist voreingestellt (24 Wasser je Ausgangsmodell, 56 in der Mischung).
+Low / High / Ultra erhöhen die Wasserzahl unabhängig von der Grafikqualität.
+
+Alle Änderungen befinden sich in dieser Kopie.
+Die ursprüngliche Animation und die vorhandenen Videos wurden nicht bearbeitet.
+Diese Kopie erzeugt kein Video. Kein Internet und keine Installation erforderlich.
+
+Weitere Hinweise und fachliche Modellgrenzen: README.md bzw. ⓘ in der Animation.

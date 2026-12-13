@@ -1,0 +1,64 @@
+DAS UNSICHTBARE RÄTSEL – INTERAKTIVE UNTERRICHTSKOPIE 1.4.2
+Prüfdatum: 10.12.2026 (Europe/Berlin)
+
+TypeScript und Produktionsbuild: erfolgreich.
+7 Prüfungen der Unterrichts-Zeitsteuerung bestanden.
+53 Browserprüfungen der tatsächlichen Offline-Datei bestanden.
+Insgesamt 60 Prüfungen bestanden.
+
+GEPRÜFTER ABLAUF
+Zwei zunächst unbenannte Lösungen.
+Je ein Universalindikatortropfen in derselben Einstellung sichtbar.
+Farbentwicklung rötlich / blauviolett, Beschriftung Name mit ? darunter.
+Automatischer Pflichtstopp bei Sekunde 27, Musik und Bild stehen.
+Namen einblenden deckt nur die Gefäßnamen auf; weiterhin Pause.
+Erst Lösungen mischen setzt die Animation fort.
+Grüne Mischung mit volumenrichtiger Summe beider Transferportionen.
+Pflichtstopp bei Sekunde 48 ohne automatischen Modellwechsel.
+
+EINZELANSICHTEN
+Nach Namensaufdeckung: Modellbuttons unter Salzsäure und Natronlauge,
+gleichzeitig mit dem Button Lösungen mischen verfügbar.
+Beide Ausgangsmodelle wurden vor und nach dem Mischen einzeln geöffnet.
+Rückfahrt vor dem Mischen erhält die Denkpause und den Mischungsbutton.
+Der dritte Modellbutton unter der Mischung erscheint erst nach dem Mischen.
+Vorher bleibt dieses Modell auch per Direktaufruf gesperrt.
+Während des Mischens bleiben alle Modellbuttons verborgen.
+Salzsäure und Natronlauge zeigen jeweils ausschließlich ihr eigenes Modell.
+Ihre Ionen und Wassermoleküle bewegen und drehen sich automatisch.
+Fortschreitende Modellzeit, geänderte Teilchendaten und Filmbilder geprüft.
+Die Teilchenansicht der Mischung zeigt zunächst nur ein Fragezeichen.
+Erst Teilchenmodell zeigen deckt Wasser, vier Na+ und vier Cl- auf.
+Dieser Klick startet zugleich automatisch die Bewegung des Mischungsmodells.
+Keine automatische Aufdeckung und keine Aufdeckung durch globale Leertaste.
+Kein animierter Reaktionsmechanismus und keine Protonenübertragung.
+Rückfahrt stellt die ursprüngliche Übersicht wieder her.
+Teilchenbewegung kann bewusst bildgenau pausiert und fortgesetzt werden.
+Neustart verdeckt beide Aufdeckungen erneut.
+
+H2O-ANZAHL
+Eigene Auswahl unabhängig von Darstellungsqualität und Ionenanzahl.
+Very Low ist voreingestellt: 24 Wasser je Ausgangsmodell, 56 in der Mischung.
+Low: 64 / 136. High: 112 / 232. Ultra: 176 / 360.
+Alle vier Stufen im Browser geprüft; Grafikqualität separat veränderbar.
+
+SICHTPRÜFUNG
+Tatsächliche Chrome-Browseraufnahmen aller Stoff- und Modellphasen betrachtet.
+720p und Full HD: Gefäßbuttons sichtbar, voneinander getrennt und bedienbar.
+Für Einzelmodelle vergrößerte Ionenbeschriftungen und freigehaltener Rückbutton.
+Mischungsmodell besitzt einen größeren Positionsraum und eigenen Kameraabstand.
+Wasser/Ionen-Verhältnisse und physikalische Modellgrenzen: README.md.
+Ein physischer Beamer und dessen Raumlicht wurden nicht geprüft.
+
+DATEIEN UND OFFLINEBETRIEB
+33 Originaldateien einschließlich des vorhandenen spulbaren Videos
+anhand der vor der Bearbeitung aufgenommenen SHA-256-Prüfsummen unverändert.
+Keine Videodatei in dieser Kopie erzeugt; kein Videoexport in der Oberfläche.
+Keine externen Netzwerkanfragen, Browser- oder Shaderfehler im Testlauf.
+Eigenständige HTML-Datei und ihre dist-Kopie sind identisch.
+
+Rohdaten: lesson-report.json und original-checksums.json.
+Szenenbilder: 01-zwei-loesungen.png bis 12-modell-mischung.png.
+
+SHA-256 von Unterricht-starten.html:
+6B2F073143CFFF632CFC6D5247ADF042B98709BD874609800234C102F74FEF05

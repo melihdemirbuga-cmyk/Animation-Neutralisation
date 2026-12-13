@@ -1,0 +1,134 @@
+[
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\main.ts",
+    "Hash": "9FCE4F2959F91D83149E68C096F33AFAA0B251D8249886B52913F5A543F80A6F"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\audio\\Score.ts",
+    "Hash": "515901659D5EBEEFDE59E0A0034AAD563D065B34CFF4ACDCA910C4FD100E87DB"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\config\\AudioConfig.ts",
+    "Hash": "3B977886F53A27B300C36CF48086FCB34060DD2E4BF348E06A6D273A9E01E671"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\config\\ChemistryConfig.ts",
+    "Hash": "129917F1E0EE9A4D67BBD988E839201D615B07DFEC3530FA96FFAB76B2068140"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\config\\InteractionConfig.ts",
+    "Hash": "97DFB200958188E011FB8A1170F23547AB6E6C81428CF3526007B0297FE09217"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\config\\TimelineConfig.ts",
+    "Hash": "83DA455C8AE7A9EC593899337E60995AA882AFFE5176B5ABBF048E545148E512"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\config\\VideoConfig.ts",
+    "Hash": "3528BEC2641FBB0B68D10311A65616948BDDC8F21D7496DFB50D83F58C12693B"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\config\\VisualConfig.ts",
+    "Hash": "CC778C190123B1BD7F5FBE9CD9543E9D88856364625A9A9598CA0C19EFE8B16F"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\core\\AnimationEngine.ts",
+    "Hash": "90831999A84E302FD796457FC38D706FA938386B0E440372646943EECF310453"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\core\\CameraController.ts",
+    "Hash": "918E6E86E90A3CE3E6529166F2AE661FF8716DC69FEFADBD45F124F1D4B6E654"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\core\\Renderer.ts",
+    "Hash": "1DCC62D64E4602EE4737D1DE3753548A3035357A3B1E7FEF471A9158D87E1746"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\core\\Timeline.ts",
+    "Hash": "087E5F77EEEE1BCCEAB559299DC665FF6E87E00821815BB005C4BAA9F0F79998"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\materials\\GlassMaterial.ts",
+    "Hash": "F0D45652BEE98F74837E0601FA9B333A2AD3376BAA1B495810E9EB2B10746D8F"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\objects\\Beaker.ts",
+    "Hash": "002EFF73B19762E7FC2AF086FEDE3604F92E26E97E48477F2E5E25364649F457"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\objects\\Labels.ts",
+    "Hash": "439CF09A27B12E55465F0C3839231C1F8DDA86C0A3E50D2EB62AB073A4498EC0"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\objects\\LiquidVolume.ts",
+    "Hash": "0BE802727CFB79707D3C35156450255C4A008B4BB040F91B7ED467B3D0C6ECFD"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\objects\\MolecularSystem.ts",
+    "Hash": "7E7B218F247715E1FA6A28B9077A119254E8B2866C5CE943043D1C897FBE4B72"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\objects\\Pipette.ts",
+    "Hash": "74C0CDE89E891C90DEFD30D2AEB07B7896EF722A4772D2131DD366277C0F2A2D"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\objects\\Stream.ts",
+    "Hash": "98E1206263CFC9B7B3CBE508430D593A8A231F5B9FA7F294D401395C351C07C7"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\scenes\\Laboratory.ts",
+    "Hash": "ABF3EB6220CE4FDB81A8AC5B7A9640544C52D73DB7FE923B2EAEB99B3CA991A5"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\scenes\\MolecularWorld.ts",
+    "Hash": "58A2628BBC481B861C95F49FD459212FB014FD4CEFF8D2598203B56B43E4AF13"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\shaders\\liquid.ts",
+    "Hash": "9C699E445E2E5079CA1C92A4E3E0298964294BBFB645B2C48E5FA6271F786780"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\ui\\Controls.ts",
+    "Hash": "F63A0BDC06BA81C62549576F36FFB3323539540AB9CEFF7247610F8F1FEF2FF0"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\ui\\style.css",
+    "Hash": "13C0E4A1576B7C065E73731B8C90BE052C7509FF4C9EC89FA0CDCE6CADC9814D"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\video\\FilmOverlay.ts",
+    "Hash": "67D5AC3ECD1AD04EC738B74978E3D2FC1C27DA0D77CDD68F861C4498DEFF689F"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\src\\video\\VideoExporter.ts",
+    "Hash": "163FA2B49DC618E231FC994B0D2603F82A6DA8CC68EE74120187D9916A33B6F5"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\scripts\\portable.mjs",
+    "Hash": "84079FF6657F14D2F13C04E1746F3B2734839D70BB0B03A9144B6B2119729321"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\Unterricht-starten.html",
+    "Hash": "92D6C72D4F8C7473821EAE528732B21BEE72C0B687C2C854548EC108D8182FC5"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\index.html",
+    "Hash": "0DE69C0410107D29B857959C8CC090A24A58B6DCD66FD5F66E5F5C2DBDCE6120"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\package.json",
+    "Hash": "394DFB677AE090C084B21DDC3540DA2B55050D08ACFA775E8C0870A2935DE0AA"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\package-lock.json",
+    "Hash": "71A4244B01B30444DA2AFC2477829C46B00CC06D95C55859829F4BDCC9557E64"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\START-HIER.txt",
+    "Hash": "BFD6E0C7EE00C1AD93EBD9C1BD0179967BF91F5CC6B2F28D75A82A9A657E596A"
+  },
+  {
+    "Path": "C:\\Users\\melih\\Desktop\\Chemie Fachseminar\\Animation Neutralisation\\Das-unsichtbare-Raetsel-spulbar.mp4",
+    "Hash": "D0E57120E4CC4573FBE719C9E88B191B91363BB4881E2D8DCD5AFF7810EBF5B7"
+  }
+]

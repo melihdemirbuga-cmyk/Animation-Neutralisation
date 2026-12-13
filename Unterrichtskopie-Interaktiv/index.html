@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0a121c" />
+  <meta name="description" content="Interaktive Unterrichtskopie: Lösungen erkennen und ihre Teilchenmodelle einzeln erkunden." />
+  <title>Das unsichtbare Rätsel · Interaktive Unterrichtskopie</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230e1722'/%3E%3Cpath d='M13 9v16q0 8 7 8t7-8V9M11 9h5m8 0h5' fill='none' stroke='%23c3a7ee' stroke-width='2'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <main id="app" aria-label="Interaktive Unterrichtsanimation">
+    <canvas id="film" aria-label="Zwei Lösungen mit Universalindikator und einzeln wählbaren Teilchenansichten"></canvas>
+    <section id="welcome" aria-label="Unterricht starten">
+      <div class="intro-top"><span class="edition">CHEMIE · INTERAKTIVE UNTERRICHTSKOPIE</span><button class="text-button" id="info-open">Hinweise für Lehrkräfte ↗</button></div>
+      <div class="intro-copy"><div class="eyebrow"><i></i> EIN VISUELLES GEDANKENEXPERIMENT</div><h1>Das unsichtbare<br><em>Rätsel.</em></h1><p>Zwei Lösungen. Eine Beobachtung.<br>Schritt für Schritt gemeinsam untersuchen.</p><div class="intro-actions"><button id="start" class="primary"><span class="play-triangle"></span> Unterricht starten</button></div></div>
+      <div class="intro-bottom"><span>BEOBACHTEN · AUFDECKEN · UNTERSUCHEN</span><span>Leise Musik · Offline</span></div>
+    </section>
+    <div id="controls" class="controls" role="region" aria-label="Unterrichtssteuerung">
+      <div class="timeline-row"><input id="seek" type="range" min="0" max="48" step="0.05" value="0" aria-label="Filmzeit in Sekunden"><output id="time">00:00 / 00:48</output></div>
+      <div class="controls-row"><div class="control-left"><button id="play" aria-label="Wiedergabe starten" title="Start / Pause (Leertaste)">▶</button><button id="restart" aria-label="Neu starten" title="Neustart (R)">↺</button><span class="divider"></span><span id="current-stage">Zwei Lösungen</span></div><div class="control-right"><button id="mute" aria-label="Musik stummschalten" aria-pressed="false" title="Musik ein/aus (M)">♪</button><input id="volume" type="range" min="0" max="1" step="0.01" value="0.18" aria-label="Musiklautstärke"><select id="speed" aria-label="Wiedergabegeschwindigkeit"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="1.5">1,5×</option></select><select id="water-density" aria-label="Anzahl der H₂O-Moleküle" title="Anzahl der dargestellten Wassermoleküle"><option value="very-low" selected>H₂O: Very Low</option><option value="low">H₂O: Low</option><option value="high">H₂O: High</option><option value="ultra">H₂O: Ultra</option></select><select id="quality" aria-label="Darstellungsqualität"><option value="low">Low</option><option value="high" selected>High</option><option value="ultra">Ultra</option></select><button id="info" aria-label="Hinweise für Lehrkräfte">ⓘ</button><button id="hide-ui" aria-label="Bedienleiste ausblenden" title="Bedienleiste (H)">◡</button><button id="fullscreen" aria-label="Vollbild umschalten" title="Vollbild (F)">⛶</button></div></div>
+    </div>
+    <section id="lesson-actions" aria-label="Nächster Unterrichtsschritt" hidden>
+      <span class="lesson-pause">PAUSE</span>
+      <button id="reveal-names" class="lesson-next" hidden>Namen einblenden</button>
+      <button id="start-mixing" class="lesson-next" hidden>Lösungen mischen →</button>
+    </section>
+    <div id="probe-buttons" aria-label="Teilchenansichten der Lösungen" hidden>
+      <button data-sample="acid" class="probe-button" aria-label="Teilchenansicht der Salzsäure öffnen">Teilchenmodell <span>↘</span></button>
+      <button data-sample="mixture" class="probe-button" aria-label="Teilchenansicht der Mischung öffnen">Teilchenmodell <span>↘</span></button>
+      <button data-sample="base" class="probe-button" aria-label="Teilchenansicht der Natronlauge öffnen">Teilchenmodell <span>↘</span></button>
+    </div>
+    <section id="inspection-overlay" aria-label="Einzelansicht der gewählten Lösung" hidden>
+      <div id="inspection-heading"><span class="inspection-model">MODELL</span><h2 id="inspection-name"></h2></div>
+      <div id="mixture-question" hidden><span class="particle-question" aria-label="Teilchenmodell noch offen">?</span><button id="reveal-model" class="lesson-next">Teilchenmodell zeigen</button></div>
+      <button id="return-to-solutions" class="return-button">← Zurück zu den Lösungen</button>
+    </section>
+    <dialog id="notes"><button id="notes-close" class="close-button" aria-label="Hinweise schließen">×</button><div class="eyebrow">NUR FÜR LEHRKRÄFTE</div><h2>Gemeinsam beobachten.</h2><p>Diese eigenständige Kopie verändert weder die ursprüngliche Animation noch die vorhandenen Videos. Sie enthält keinen Videoexport.</p><h3>Unterrichtsablauf</h3><p>Zunächst sind zwei unbenannte Lösungen zu sehen. Je ein Tropfen Universalindikator färbt die linke Lösung rötlich und die rechte blauviolett. Anschließend erscheint auf beiden Gefäßen „Name“ mit einem Fragezeichen darunter. Bild und Musik halten an. „Namen einblenden“ zeigt Salzsäure und Natronlauge, ohne den Film fortzusetzen. Erst „Lösungen mischen“ startet den Mischvorgang. Danach bleibt die grüne Mischung stehen.</p><h3>Teilchenansichten</h3><p>Die Buttons unter den Gefäßen führen jeweils nur in die ausgewählte Lösung. Die Teilchen bewegen und drehen sich nach der Zoomfahrt automatisch. Die Teilchenmodellbuttons von Salzsäure und Natronlauge erscheinen bereits nach dem Aufdecken der Namen, beim Mischungsbutton. Nach dem fertigen Mischen kommt der Button für das Modell der Mischung hinzu. Salzsäure zeigt Wasser, Oxonium- und Chlorid-Ionen; Natronlauge Wasser, Natrium- und Hydroxid-Ionen. Die Mischung zeigt zunächst nur ein Fragezeichen. Erst „Teilchenmodell zeigen“ deckt Wasser, Natrium- und Chlorid-Ionen der neutralen Mischung auf. Die Auflösung bleibt bis zu diesem bewussten Klick verborgen; der eigentliche Reaktionsmechanismus wird nicht animiert. „Zurück zu den Lösungen“ führt wieder zur vorherigen Übersicht.</p><h3>Modellgrenzen</h3><p>Gleiche Volumina (je 50 ml) gleich konzentrierter Lösungen (je 0,01 mol/l). Universalindikatorfarben sind idealisiert und am eigenen Realversuch abzugleichen. Die Modelle sind nicht maßstabsgetreu, Wasser ist stark unterrepräsentiert. Indikator, Hydrathüllen und Wasserautoprotolyse sind ausgelassen. Die Mischung enthält im vereinfachten Modell gleich viele Na⁺- und Cl⁻-Ionen; keine vollständige Entfernung von H₃O⁺ und OH⁻ in realem Wasser wird behauptet. Alle Darstellungen sind qualitative Modelle, keine quantitative Teilchensimulation.</p><h3>Bedienung</h3><p>Leertaste: Start/Pause, im aufgedeckten Modell Teilchenbewegung pausieren oder fortsetzen. H₂O: Very Low reduziert die Wasseranzahl auf 24 je Ausgangsmodell (56 in der Mischung); Low, High und Ultra zeigen mehr Wasser. Diese Auswahl ist unabhängig von der Darstellungsqualität. Die Namen und das Mischungsmodell werden nur durch ihren eigenen Button aufgedeckt. R: kompletter Neustart mit verdeckten Namen und verdecktem Mischungsmodell. F: Vollbild. M: Musik. H: Bedienleiste. Esc: aus einer Teilchenansicht zurück. Zeitleiste und Pfeiltasten erlauben Rücksprünge; die erste Aufdeckpause lässt sich nicht unbeabsichtigt überspringen.</p></dialog>
+    <div id="error" role="alert" hidden></div>
+  </main>
+  <script type="module" src="/src/lesson.ts"></script>
+</body>
+</html>
+
+

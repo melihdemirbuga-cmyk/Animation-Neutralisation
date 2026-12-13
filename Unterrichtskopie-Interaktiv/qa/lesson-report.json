@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-10T12:14:34.541Z",
+  "checks": [
+    {
+      "name": "Beide Ausgangsproben sind zunächst unbenannt",
+      "ok": true
+    },
+    {
+      "name": "Very Low ist als unabhängige H₂O-Auswahl voreingestellt",
+      "ok": true
+    },
+    {
+      "name": "Die Kopie hat keinen Videoexport",
+      "ok": true
+    },
+    {
+      "name": "Kein vorzeitiger Stopp vor dem Indikator",
+      "ok": true
+    },
+    {
+      "name": "Nach dem Indikator stoppt der Film bei Name / ?",
+      "ok": true
+    },
+    {
+      "name": "Fragezeichenpause hält Bild und Musik dauerhaft an",
+      "ok": true
+    },
+    {
+      "name": "Leertaste und Vorspulen umgehen das Aufdecken nicht",
+      "ok": true
+    },
+    {
+      "name": "Nur der Namensbutton erscheint an der ersten Pause",
+      "ok": true
+    },
+    {
+      "name": "Ein eigener Klick deckt beide Gefäßnamen auf",
+      "ok": true
+    },
+    {
+      "name": "Namen aufdecken startet weder Film noch Musik",
+      "ok": true
+    },
+    {
+      "name": "Beim Mischungsbutton erscheinen die beiden Ausgangsmodellbuttons",
+      "ok": true
+    },
+    {
+      "name": "Die Mischung bleibt vor ihrem Entstehen auch per Direktaufruf gesperrt",
+      "ok": true
+    },
+    {
+      "name": "acid: Modell ist schon vor dem Mischen einzeln und bewegt untersuchbar",
+      "ok": true
+    },
+    {
+      "name": "acid: Rückfahrt erhält die Denkpause und den Mischungsbutton",
+      "ok": true
+    },
+    {
+      "name": "base: Modell ist schon vor dem Mischen einzeln und bewegt untersuchbar",
+      "ok": true
+    },
+    {
+      "name": "base: Rückfahrt erhält die Denkpause und den Mischungsbutton",
+      "ok": true
+    },
+    {
+      "name": "Erst Lösungen mischen setzt die Animation fort",
+      "ok": true
+    },
+    {
+      "name": "Während des Mischens bleiben die Teilchenbuttons verborgen",
+      "ok": true
+    },
+    {
+      "name": "Die fertige Mischung stoppt vor jedem automatischen Modellwechsel",
+      "ok": true
+    },
+    {
+      "name": "Erst nach dem Mischen erscheinen alle drei Modellbuttons",
+      "ok": true
+    },
+    {
+      "name": "Volumen der Mischung entspricht der Summe beider Portionen",
+      "ok": true
+    },
+    {
+      "name": "Alle drei Modellbuttons sind in 1280×720 sichtbar und getrennt",
+      "ok": true,
+      "buttons": [
+        {
+          "x": 289.7109375,
+          "y": 502.71875,
+          "width": 148.421875,
+          "height": 43
+        },
+        {
+          "x": 565.7890625,
+          "y": 502.71875,
+          "width": 148.421875,
+          "height": 43
+        },
+        {
+          "x": 841.8515625,
+          "y": 502.71875,
+          "width": 148.421875,
+          "height": 43
+        }
+      ]
+    },
+    {
+      "name": "Alle drei Modellbuttons sind in 1920×1080 sichtbar und getrennt",
+      "ok": true,
+      "buttons": [
+        {
+          "x": 471.6796875,
+          "y": 754.09375,
+          "width": 148.421875,
+          "height": 43
+        },
+        {
+          "x": 885.7890625,
+          "y": 754.09375,
+          "width": 148.421875,
+          "height": 43
+        },
+        {
+          "x": 1299.8828125,
+          "y": 754.09375,
+          "width": 148.421875,
+          "height": 43
+        }
+      ]
+    },
+    {
+      "name": "acid: ausschließlich das gewählte Teilchenmodell sichtbar",
+      "ok": true
+    },
+    {
+      "name": "acid: Teilchenbewegung startet ohne zusätzlichen Klick",
+      "ok": true
+    },
+    {
+      "name": "acid: Ionen bewegen und drehen sich sichtbar",
+      "ok": true
+    },
+    {
+      "name": "acid: auch H₂O-Moleküle ändern ihre Position und Orientierung",
+      "ok": true
+    },
+    {
+      "name": "acid: Very Low zeigt 24 H₂O-Moleküle und unverändert acht Ionen",
+      "ok": true
+    },
+    {
+      "name": "acid: bewusste Pause hält die Teilchen bildgenau an",
+      "ok": true
+    },
+    {
+      "name": "Alle vier Wasserstufen verändern ausschließlich die H₂O-Anzahl",
+      "ok": true,
+      "observed": [
+        {
+          "density": "very-low",
+          "count": 24,
+          "quality": "high",
+          "ions": 8
+        },
+        {
+          "density": "low",
+          "count": 64,
+          "quality": "high",
+          "ions": 8
+        },
+        {
+          "density": "high",
+          "count": 112,
+          "quality": "high",
+          "ions": 8
+        },
+        {
+          "density": "ultra",
+          "count": 176,
+          "quality": "high",
+          "ions": 8
+        }
+      ]
+    },
+    {
+      "name": "Darstellungsqualität und H₂O-Anzahl sind unabhängig",
+      "ok": true
+    },
+    {
+      "name": "Pausierte Teilchenbewegung lässt sich fortsetzen",
+      "ok": true
+    },
+    {
+      "name": "acid: Rückfahrt stellt die ursprüngliche Übersicht wieder her",
+      "ok": true
+    },
+    {
+      "name": "base: ausschließlich das gewählte Teilchenmodell sichtbar",
+      "ok": true
+    },
+    {
+      "name": "base: Teilchenbewegung startet ohne zusätzlichen Klick",
+      "ok": true
+    },
+    {
+      "name": "base: Ionen bewegen und drehen sich sichtbar",
+      "ok": true
+    },
+    {
+      "name": "base: auch H₂O-Moleküle ändern ihre Position und Orientierung",
+      "ok": true
+    },
+    {
+      "name": "base: Very Low zeigt 24 H₂O-Moleküle und unverändert acht Ionen",
+      "ok": true
+    },
+    {
+      "name": "base: bewusste Pause hält die Teilchen bildgenau an",
+      "ok": true
+    },
+    {
+      "name": "base: Rückfahrt stellt die ursprüngliche Übersicht wieder her",
+      "ok": true
+    },
+    {
+      "name": "Mischungszoom zeigt zunächst ausschließlich ein ruhendes Fragezeichen",
+      "ok": true
+    },
+    {
+      "name": "Das Mischungsmodell wird nicht automatisch oder per Leertaste aufgedeckt",
+      "ok": true
+    },
+    {
+      "name": "Aufdecken startet automatisch nur das bewegte Mischungsmodell",
+      "ok": true
+    },
+    {
+      "name": "Mischung: Ionen und Wassermoleküle bewegen sich nach dem Aufdecken",
+      "ok": true
+    },
+    {
+      "name": "Very Low erhält das elektroneutrale Mischungsmodell mit 56 H₂O-Molekülen",
+      "ok": true
+    },
+    {
+      "name": "Natrium und Chlorid bleiben einatomige Ionen",
+      "ok": true
+    },
+    {
+      "name": "Wasserstufe Low erhöht auch in der Mischung ausschließlich Wasser",
+      "ok": true
+    },
+    {
+      "name": "Esc kehrt zur unveränderten Mischung zurück",
+      "ok": true
+    },
+    {
+      "name": "Neustart verdeckt beide Aufdeckungen und alle Modellbuttons",
+      "ok": true
+    },
+    {
+      "name": "Namen aufdecken per Tastatur zeigt beide Ausgangsmodellbuttons",
+      "ok": true
+    },
+    {
+      "name": "Originaldateien und vorhandenes Video sind unverändert",
+      "ok": true,
+      "files": 33
+    },
+    {
+      "name": "Keine externen Netzwerkanfragen",
+      "ok": true,
+      "network": []
+    },
+    {
+      "name": "Keine Browser- oder Shaderfehler",
+      "ok": true,
+      "errors": []
+    }
+  ],
+  "errors": [],
+  "network": [],
+  "allPassed": true
+}

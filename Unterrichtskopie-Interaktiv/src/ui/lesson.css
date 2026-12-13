@@ -1,0 +1,23 @@
+@import './style.css';
+[hidden]{display:none!important}
+#welcome .intro-copy{max-width:680px}#welcome h1{font-size:clamp(54px,5.4vw,96px)}
+#current-stage{font-size:13px;color:#c0d0dc;margin-left:5px;white-space:nowrap}
+.controls{width:min(1020px,calc(100% - 48px))}
+#lesson-actions{position:fixed;left:50%;bottom:132px;transform:translateX(-50%);z-index:25;display:flex;align-items:center;gap:18px;background:#0b1927ed;border:1px solid #b9d5cb40;border-radius:7px;padding:10px 12px 10px 20px;box-shadow:0 12px 36px #0004}
+.lesson-pause{font-size:10px;letter-spacing:.18em;color:#a8c0ce}
+.lesson-next{border-radius:4px;padding:12px 18px;font-size:15px;font-weight:600;min-height:44px;background:#d9eddd;color:#142c27;box-shadow:0 3px 14px #0002}
+.lesson-next:hover{background:#edf8ef}.lesson-next:focus-visible{outline:3px solid #e8def5;outline-offset:4px}
+#probe-buttons{position:absolute;inset:0;pointer-events:none;z-index:22}
+.probe-button{position:absolute;transform:translateX(-50%);pointer-events:auto;background:#112638ed;color:#e4edf5;border:1px solid #a9c5d069;padding:11px 15px;border-radius:5px;white-space:nowrap;font-size:14px;min-height:43px;box-shadow:0 6px 24px #0005}
+.probe-button:hover{background:#203e51;border-color:#cddce5}.probe-button span{margin-left:10px;color:#c9b0e9}
+#inspection-overlay{position:absolute;inset:0;pointer-events:none;z-index:23}
+#inspection-heading{position:absolute;top:7%;left:50%;transform:translateX(-50%);text-align:center;white-space:nowrap}
+.inspection-model{display:inline-block;font-size:12px;letter-spacing:.22em;background:#0a1524ed;border:1px solid #a8bfd34f;border-radius:3px;padding:7px 12px;color:#d3e1eb}
+#inspection-name{font-family:"Segoe UI",Arial,sans-serif;font-size:clamp(23px,2.2vw,34px);font-weight:400;letter-spacing:.015em;margin:15px 0;color:#e5edf3}
+#mixture-question{position:absolute;left:50%;top:43%;transform:translate(-50%,-20%);display:flex;flex-direction:column;align-items:center;gap:28px;pointer-events:auto}
+.particle-question{font-family:Georgia,"Times New Roman",serif;font-size:clamp(110px,13vw,190px);line-height:1;color:#d6c1ed;text-shadow:0 0 70px #cbb0ed29}
+.return-button{position:absolute;left:50%;bottom:133px;transform:translateX(-50%);pointer-events:auto;color:#cbdde8;background:#112638ed;border:1px solid #a9c5d069;border-radius:5px;padding:12px 20px;font-size:15px;min-height:44px;white-space:nowrap}
+.return-button:hover{background:#203e51}#error{z-index:80}
+@media(max-width:1100px){#current-stage{font-size:12px}.controls{width:calc(100% - 32px)}}
+@media(max-width:800px){#current-stage{max-width:180px;overflow:hidden;text-overflow:ellipsis}.probe-button{font-size:12px;padding:10px}.probe-button span{margin-left:5px}#lesson-actions,.return-button{bottom:123px}#lesson-actions{gap:12px;padding-left:14px}.lesson-next{font-size:14px;padding:11px 14px}.intro-top .edition{max-width:185px;line-height:1.6}.intro-bottom{font-size:9px}}
+@media(max-width:560px){#current-stage{display:none}.probe-button{font-size:11px;padding:9px 7px}.probe-button span{display:none}.control-right{gap:1px}.controls .divider{margin:0 2px}.intro-copy p{font-size:15px}}
